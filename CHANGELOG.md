@@ -3,7 +3,15 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
-## [Unreleased](https://github.com/veeqo/activejob-uniqueness/compare/v0.4.0...HEAD)
+## [Unreleased](https://github.com/mysencare/activejob-uniqueness/compare/v0.4.1...HEAD)
+
+
+## [0.4.1](https://github.com/mysencare/activejob-uniqueness/compare/v0.4.0...v0.4.1) - 2026-11-30
+
+### Added
+
+- Rails 8.1 support: allow `activejob < 9` and replace the deprecated `ActiveSupport::Configurable` with plain accessors (from [#97](https://github.com/veeqo/activejob-uniqueness/pull/97))
+- Sidekiq 8 support: unlock dead and deleted jobs wrapped in `Sidekiq::ActiveJob::Wrapper` (from [#92](https://github.com/veeqo/activejob-uniqueness/pull/92))
 
 
 ## [0.4.0](https://github.com/veeqo/activejob-uniqueness/compare/v0.3.2...v0.4.0) - 2024-12-07
