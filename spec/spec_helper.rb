@@ -10,11 +10,7 @@ begin
 rescue LoadError
   require 'active_job/uniqueness'
 else
-  begin
-    require 'sidekiq/rails'
-  rescue LoadError
-    nil
-  end
+  require 'sidekiq/rails' if Gem.loaded_specs.key?('railties')
   require 'active_job/uniqueness/sidekiq_patch'
 end
 

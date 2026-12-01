@@ -30,7 +30,6 @@ end
 
 appraise 'activejob-8.0.x' do
   gem 'activejob', '>= 8.0.0.rc1', '< 8.1'
-  gem 'json', '< 3'
 end
 
 appraise 'activejob-8.1.x' do
@@ -49,6 +48,7 @@ end
 
 appraise 'sidekiq-6.x' do
   gem 'sidekiq', '~> 6.4'
+  gem 'activejob', '< 8.1'
 end
 
 appraise 'sidekiq-7.x' do
