@@ -1,9 +1,5 @@
 # frozen_string_literal: true
 
-appraise 'activejob-4.2.x' do
-  gem 'activejob', '~> 4.2.11'
-end
-
 appraise 'activejob-5.2.x' do
   gem 'activejob', '~> 5.2.8'
 end
@@ -34,11 +30,6 @@ end
 
 appraise 'activejob-8.1.x' do
   gem 'activejob', '~> 8.1.0'
-end
-
-appraise 'sidekiq-4.x' do
-  gem 'sidekiq', '~> 4.2'
-  gem 'activejob', '~> 5.2'
 end
 
 appraise 'sidekiq-5.x' do
