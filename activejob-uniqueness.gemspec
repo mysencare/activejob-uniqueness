@@ -26,9 +26,9 @@ Gem::Specification.new do |spec|
 
   spec.require_paths = ['lib']
 
-  spec.required_ruby_version = '>= 2.5'
+  spec.required_ruby_version = '>= 2.7'
 
-  spec.add_dependency 'activejob', '>= 4.2', '< 9'
+  spec.add_dependency 'activejob', '>= 5.2', '< 9'
   spec.add_dependency 'redlock', '>= 2.0', '< 3'
 
   spec.add_development_dependency 'appraisal', '~> 2.3.0'
